@@ -24,14 +24,7 @@
 
 <img src="assets/s-check.svg" width="100%" alt="How I check my work">
 
-```mermaid
-flowchart LR
-  A[Fix the tests first] --> B[Build it]
-  B --> C{Matches an independent reference?}
-  C -- no --> B
-  C -- yes --> D[Run held-out cases once]
-  D --> E[Publish, with what is still open]
-```
+<img src="assets/check.svg" width="100%" alt="Fix the tests first, build, match an independent reference (if not, fix it), run held-out cases once, publish with gaps listed">
 
 <img src="assets/s-more.svg" width="100%" alt="Also on the bench">
 
